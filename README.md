@@ -1,8 +1,16 @@
 # buddy
 
-Tiny personal stash app built with TypeScript and Vite.
+Tiny Tamagotchi-like pixel pet built with TypeScript and Vite.
 
-It stores everything in `localStorage`, so data stays in the current browser on the current device. There is no backend and nothing syncs anywhere.
+Buddy stores its state in `localStorage`. The app uses local browser time to choose the park's time of day and to calculate how much time passed since the last visit.
+
+## Current scope
+
+- Starting baby form
+- Pixel-art park environment
+- Local elapsed-time simulation
+- Feed interaction
+- Evolution-tree foundations for later forms
 
 ## Stack
 
@@ -27,8 +35,8 @@ npm run preview
 
 ## Deployment
 
-Pushing to `main` triggers the GitHub Actions workflow in `.github/workflows/deploy.yml`, which builds the app and deploys it to GitHub Pages.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the app and deploys it to GitHub Pages.
 
-Expected Pages URL after the repository is published:
+Expected Pages URL:
 
 `https://wackyweasel.github.io/buddy/`
